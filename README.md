@@ -2,10 +2,8 @@
 <h3 align="center">AI Engineer | Backend & Applied AI Developer</h3>
 
 <p align="center">
-  <a href="mailto:anthonypelaez052@gmail.com"><img src="https://img.shields.io/badge/Email-anthonypelaez052@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://www.linkedin.com/in/anthony-pelaez-valverde/"><img src="https://img.shields.io/badge/LinkedIn-Edner_Anthony_Pelaez-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <img src="https://img.shields.io/badge/Location-Madrid,_Spain-FF5733?style=for-the-badge&logo=google-maps&logoColor=white" alt="Location">
-  <img src="https://img.shields.io/badge/Phone-+34_604_84_79_17-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Phone">
 </p>
 
 ---
@@ -50,7 +48,7 @@ Mi enfoque técnico se centra en **Python**, **FastAPI** y **LangGraph**. Combin
 
 ### 💻 Proyecto Destacado
 
-#### 🤖 Plataforma Digital Interna (Proyecto Monorepo Académico)
+#### 🤖 [Plataforma Digital Interna (Proyecto Monorepo Académico)](https://github.com/AnthonyPV052/ai.engineering-company-project-monorepo)
 *Plataforma diseñada para una cadena de restaurantes, centralizando operaciones, incidencias, inventarios, proveedores, telemetría, un agente de soporte de IA y pipelines de datos.*
 
 *   📄 **Automatización de RFP:** Implementé un sistema automatizado de ingesta de RFPs que lee archivos PDF, utiliza LLMs para analizar la información y genera tickets para aprobación o rechazo humano.
@@ -58,7 +56,6 @@ Mi enfoque técnico se centra en **Python**, **FastAPI** y **LangGraph**. Combin
 *   🔗 **Integración Full-Stack:** Conecté múltiples frontends en **Next.js 16** con una API central en **FastAPI**, agentes de **LangGraph**, telemetría y colas de tareas con **Celery**.
 *   🐳 **Infraestructura:** Despliegue y soporte con **Docker Compose**, **Redis**, **Qdrant** y **PostgreSQL/Supabase**.
 
-*(💡 Nota: Puedes añadir el enlace al repositorio de este proyecto cuando sea público).*
 
 ---
 
