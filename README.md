@@ -73,7 +73,7 @@ Mi enfoque técnico se centra en **Python**, **FastAPI** y **LangGraph**. Combin
 
 ### 🌐 Idiomas
 *   🇪🇸 **Español:** Nativo
-*   🇬🇧 **Inglés:** Intermedio
+*   🇬🇧 **Inglés:** B2
 
 ---
 
